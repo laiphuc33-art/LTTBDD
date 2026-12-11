@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Bai01-TongQuan",
-    "slug": "Bai01-TongQuan",
+    "name": "LTTBDD - Bai 01",
+    "slug": "lttbdd-bai01",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
