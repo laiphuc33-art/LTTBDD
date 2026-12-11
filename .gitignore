@@ -1,0 +1,23 @@
+# Thu vien
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Cau hinh ca nhan
+.claude/
+.env
+.env.*
+
+# File tam
+*.log
+.DS_Store
+Thumbs.db
+
+# Bao mat
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
