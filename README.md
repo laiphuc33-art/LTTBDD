@@ -12,7 +12,7 @@
 
 | Bài | Nội dung | Trạng thái |
 |---|---|---|
-| 01 | Tổng quan lập trình di động | 🟡 Đã thực hành khởi tạo |
+| 01 | [Tổng quan lập trình di động](./Bai01-TongQuan) | ✅ Hoàn thành |
 | 02 | [Ứng dụng Native và React cơ bản](./Bai02-ReactCoBan) | 🟡 Đang thực hiện |
 | 03 | Flexbox và bố cục | ⚪ Chưa thực hiện |
 | 04 | Điều hướng giữa các màn hình | ⚪ Chưa thực hiện |
