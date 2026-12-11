@@ -14,7 +14,7 @@
 |---|---|---|
 | 01 | [Tổng quan lập trình di động](./Bai01-TongQuan) | ✅ Hoàn thành |
 | 02 | [Ứng dụng Native và React cơ bản](./Bai02-ReactCoBan) | ✅ Hoàn thành |
-| 03 | Flexbox và bố cục | ⚪ Chưa thực hiện |
+| 03 | [Flexbox và bố cục](./Bai03-Flexbox) | ✅ Hoàn thành  |
 | 04 | Điều hướng giữa các màn hình | ⚪ Chưa thực hiện |
 | 05 | Hiển thị danh sách | ⚪ Chưa thực hiện |
 | 06 | Hiển thị tiến độ | ⚪ Chưa thực hiện |
