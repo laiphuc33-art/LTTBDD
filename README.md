@@ -16,7 +16,7 @@
 | 02 | [Ứng dụng Native và React cơ bản](./Bai02-ReactCoBan) | ✅ Hoàn thành |
 | 03 | [Flexbox và bố cục](./Bai03-Flexbox) | ✅ Hoàn thành  |
 | 04 | [Điều hướng giữa các màn hình](./Bai04-Navigation) | ✅ Hoàn thành |
-| 05 | Hiển thị danh sách | ⚪ Chưa thực hiện |
+| 05 | [Hiển thị danh sách](./Bai05-DanhSach) | ✅ Hoàn thành |
 | 06 | Hiển thị tiến độ | ⚪ Chưa thực hiện |
 | 07 | Định vị và bản đồ | ⚪ Chưa thực hiện |
 | 08 | Thu thập đầu vào từ người dùng | ⚪ Chưa thực hiện |
