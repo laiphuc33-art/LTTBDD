@@ -17,7 +17,7 @@
 | 03 | [Flexbox và bố cục](./Bai03-Flexbox) | ✅ Hoàn thành  |
 | 04 | [Điều hướng giữa các màn hình](./Bai04-Navigation) | ✅ Hoàn thành |
 | 05 | [Hiển thị danh sách](./Bai05-DanhSach) | ✅ Hoàn thành |
-| 06 | Hiển thị tiến độ | ⚪ Chưa thực hiện |
+| 06 | [Hiển thị tiến độ](./Bai06-Progress) | ✅ Hoàn thành |
 | 07 | Định vị và bản đồ | ⚪ Chưa thực hiện |
 | 08 | Thu thập đầu vào từ người dùng | ⚪ Chưa thực hiện |
 | 09 | Màn hình Modal | ⚪ Chưa thực hiện |
