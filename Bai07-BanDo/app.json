@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Bài 07 - Cà phê gần tôi",
+    "slug": "lttbdd-bai07",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro"
+    },
+    "ios": {
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Dùng vị trí của bạn để tính khoảng cách đến các quán cà phê khi đang mở ứng dụng."
+      }
+    }
+  }
+}
