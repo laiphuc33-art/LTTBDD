@@ -20,8 +20,14 @@
 | 06 | [Hiển thị tiến độ](./Bai06-Progress) | ✅ Hoàn thành |
 | 07 | [Định vị và bản đồ](./Bai07-BanDo) | ✅ Đã hoàn thành |
 | 08 | [Thu thập đầu vào từ người dùng](./Bai08-DatBan) | ✅ Đã hoàn thành |
-| 09 | Màn hình Modal | ⚪ Chưa thực hiện |
-| 10 | Cử chỉ người dùng | ⚪ Chưa thực hiện |
+| 09 | [Màn hình Modal](./Bai09-Modal) | ✅ Đã hoàn thành |
+| 10 | [Cử chỉ người dùng](./Bai10-CuChi) | ✅ Đã hoàn thành |
+## 🎉 Tổng kết tiến độ
+
+- Tổng số bài thực hành: 10
+- Đã hoàn thành: 10/10
+- Tiến độ: 100%
+- Trạng thái: ✅ Đã hoàn thành toàn bộ bài thực hành
 
 ## 🛠️ Công cụ sử dụng
 
