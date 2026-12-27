@@ -1,0 +1,18 @@
+.cafe-pin::before {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 18px;
+  background: radial-gradient(circle, white 25%, #87583d 29%);
+  border: 2px solid white;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  box-shadow: -2px 2px 5px #5d403755;
+}
+.cafe-popup {
+  border: none;
+  background: white;
+  font: 600 15px/1.6 system-ui, sans-serif;
+  cursor: pointer;
+  color: #5d4037;
+}
